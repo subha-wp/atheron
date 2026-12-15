@@ -57,49 +57,8 @@ function renderChrome() {
     onScroll();
   }
 
-  const footer = document.querySelector("[data-footer]");
-  if (footer) {
-    footer.className = "site-footer";
-    footer.innerHTML = `
-      <div class="container">
-        <div class="footer-grid">
-          <div>
-            ${logo()}
-            <p style="margin-top:18px">Energy for the road ahead. LiFePO₄ lithium batteries for electric scooters and e-rickshaws, made in India.</p>
-            <a class="store-btn" href="${CONTACT.playStore}" target="_blank" rel="noopener">${ICON.play}<span><small>GET IT ON</small><b>Google Play</b></span></a>
-          </div>
-          <div>
-            <h4>Products</h4>
-            <ul>
-              <li><a href="scooter.html">E-Scooter · AT L2 Series</a></li>
-              <li><a href="rickshaw.html">E-Rickshaw power packs</a></li>
-              <li><a href="app.html">Atheron EV OS app</a></li>
-            </ul>
-          </div>
-          <div>
-            <h4>Company</h4>
-            <ul>
-              <li><a href="contact.html">Contact</a></li>
-              <li><a href="contact.html#enquiry">Dealer enquiry</a></li>
-              <li><a href="privacy.html">Privacy policy</a></li>
-            </ul>
-          </div>
-          <div>
-            <h4>Reach us</h4>
-            <ul>
-              <li><a href="${CONTACT.phoneHref}">${CONTACT.phone}</a></li>
-              <li><a href="mailto:${CONTACT.email}">${CONTACT.email}</a></li>
-              <li><a href="${waLink("Hi Atheron")}" target="_blank" rel="noopener">WhatsApp</a></li>
-            </ul>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <span>© <span data-year></span> Atheron Energy Private Limited. All rights reserved.</span>
-          <span>Made in India <span class="flag" aria-hidden="true"><i></i><i></i><i></i></span></span>
-        </div>
-      </div>`;
-    footer.querySelector("[data-year]").textContent = new Date().getFullYear();
-  }
+  // The footer is static HTML in every page (legal details must be visible without JavaScript).
+  document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
 
   if (!document.querySelector(".wa-float")) {
     const wa = document.createElement("a");

@@ -8,6 +8,16 @@ export const CONTACT = {
   playStore: "https://play.google.com/store/apps/details?id=com.devcodersubha.atheron",
 };
 
+// Legal entity details — as on the MCA Certificate of Incorporation and GST certificate.
+export const LEGAL = {
+  name: "Atheron Energy Private Limited",
+  brand: "Atheron Lithium",
+  address: "Jadabnagar, Rajarampur, Jamtala, Kulpi, South 24 Parganas – 743348, West Bengal, India",
+  plant: "31-B 19, Thuklabad, Badar Pur, New Delhi, Delhi – 110044, India",
+  cin: "U27201WR2026PTC294911",
+  gstin: "19ABGCA0296G1ZL",
+};
+
 // AT L2 Series — electric scooters. Dimensions in mm: [width, height, depth].
 export const SCOOTER = [
   { id: "l2-60-30", name: "AT L2 60V 30Ah", v: 60, ah: 30, kwh: 1.8, range: [60, 70], dims: [203, 305, 152], dimText: "203 × 152 × 305", shape: "tall", warranty: 36 },
