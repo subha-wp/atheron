@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>E-Rickshaw Lithium Batteries — 60V 105Ah, 51.2V PRO, 60V 100Ah | Atheron</title>
+  <meta name="description" content="Atheron LiFePO₄ e-rickshaw power packs: 60V 105Ah (36-month warranty), 51.2V 105Ah PRO with IP66 and 60-month warranty, and the new 60V 100Ah." />
+  <meta name="theme-color" content="#0a0c0b" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body data-page="rickshaw">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="bg-fx" aria-hidden="true"></div>
+  <header data-header></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container config">
+        <div class="viewer config-viewer reveal" id="r-viewer">
+          <img class="viewer-fallback" src="assets/img/sticker-51v-105ah-pro.webp" alt="Atheron e-rickshaw battery label" />
+          <div class="viewer-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.9-5.9-2.4L3.3 16.8a2 2 0 0 1 2.8-2.8L8 15.8"/></svg> Drag to rotate · scroll to zoom</div>
+        </div>
+        <div class="config-panel">
+          <p class="eyebrow reveal">E-Rickshaw power packs</p>
+          <h1 class="h-lg reveal d1">Power for the <span class="italic-accent">full shift.</span></h1>
+          <p class="muted reveal d2">105Ah-class LiFePO₄ packs built for daily e-rickshaw duty. Pick a pack:</p>
+          <div class="model-tabs reveal d2" id="r-tabs" role="group" aria-label="Choose e-rickshaw pack"></div>
+          <div class="spec-grid reveal d3" aria-live="polite">
+            <div class="spec"><span>Voltage</span><b><span id="r-v">60</span><small> V</small></b></div>
+            <div class="spec"><span>Capacity</span><b><span id="r-ah">105</span><small> Ah</small></b></div>
+            <div class="spec"><span>Energy</span><b><span id="r-kwh">6.30</span><small> kWh</small></b></div>
+            <div class="spec"><span>Warranty</span><b id="r-w">36<small> months</small></b></div>
+            <div class="spec wide"><span>Highlights</span><b id="r-feat">Built for performance</b></div>
+          </div>
+          <div class="toggle-row reveal d3">
+            <button class="switch" id="t-inside" aria-pressed="false"><i></i> Look inside</button>
+            <button class="switch" id="t-rotate" aria-pressed="true"><i></i> Auto-rotate</button>
+          </div>
+          <div class="hero-actions reveal d4">
+            <a class="btn btn-lime" id="r-enquire" href="#" target="_blank" rel="noopener">Get price on WhatsApp</a>
+            <a class="btn btn-ghost" href="#compare">Compare packs</a>
+          </div>
+          <p class="note reveal d4">The 3D model shows the pack's look and label. Exact dimensions depend on your vehicle, so ask us before you order.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compare -->
+    <section class="section" id="compare">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Compare</p>
+          <h2 class="h-lg">Three packs. Pick your shift.</h2>
+          <p class="lead">Tap a card to load it in 3D.</p>
+        </div>
+        <div class="compare" id="r-compare"></div>
+      </div>
+    </section>
+
+    <!-- Real labels -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">The real label</p>
+          <h2 class="h-lg">What you'll see on your battery.</h2>
+        </div>
+        <div class="stickers">
+          <figure class="sticker-card reveal" data-tilt="8" style="margin:0">
+            <img src="assets/img/sticker-60v-105ah.webp" alt="Atheron Lithium 60V 105Ah lithium iron phosphate e-rickshaw power pack, 36 months warranty" loading="lazy" />
+            <figcaption>60V 105Ah · LiFePO₄ · 36-month warranty</figcaption>
+          </figure>
+          <figure class="sticker-card reveal d1" data-tilt="8" style="margin:0">
+            <img src="assets/img/sticker-51v-105ah-pro.webp" alt="Atheron Lithium PRO 51.2V 105Ah LFP e-rickshaw power pack, 60 months warranty, IP66 protection" loading="lazy" />
+            <figcaption>51.2V 105Ah PRO · LFP · IP66 · 60-month warranty</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="cards-3">
+          <article class="card reveal"><span class="f-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3 style="margin-top:16px">Built for performance</h3><p class="muted">Steady voltage keeps pickup strong even when the rickshaw is fully loaded.</p></article>
+          <article class="card reveal d1"><span class="f-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7l10-5Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></span><h3 style="margin-top:16px">Engineered for reliability</h3><p class="muted">LiFePO₄ cells and a Smart BMS with cell balancing for long service life.</p></article>
+          <article class="card reveal d2"><span class="f-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2.7 6.3 8.4a8 8 0 1 0 11.4 0L12 2.7Z"/></svg></span><h3 style="margin-top:16px">Safe. Stable. Long lasting.</h3><p class="muted">The PRO pack adds IP66 protection and high cycle life for the toughest routes.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- App tie-in -->
+    <section class="section">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Atheron EV OS</p>
+          <h2 class="h-lg">Know your pack before your passengers do.</h2>
+          <p class="lead">Connect a Bluetooth-enabled Atheron pack to the free EV OS app. You'll see live charge, every cell's voltage and your warranty, and you can ask the AI Engineer about your e-rickshaw in Hindi, Bengali or English.</p>
+          <a class="btn btn-lime" href="app.html">See the app</a>
+        </div>
+        <div class="phone-wrap reveal d1" data-phone></div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2>Fleet or dealer order?</h2>
+            <p>Tell us how many vehicles you run and their voltage. We'll share pricing and delivery.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-dark" href="https://wa.me/911169313594?text=Hi%20Atheron%2C%20I%27d%20like%20pricing%20for%20e-rickshaw%20batteries." target="_blank" rel="noopener">WhatsApp us</a>
+            <a class="btn btn-outline-dark" href="tel:+911169313594">Call now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-footer></footer>
+  <script type="module" src="js/site.js"></script>
+  <script type="module" src="js/rickshaw.js"></script>
+</body>
+</html>
