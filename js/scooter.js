@@ -59,7 +59,7 @@ const rows = [
   ["BMS type", "Smart BMS with multi-level protection"],
   ["BMS protections", "OVP · UVP · OCP · SCP · OTP"],
   ["Cell balancing", "Yes"],
-  ["Battery dimension (mm)", "dims"],
+  ["Battery dimension (mm)", (m) => m.dimText],
   ["Charge / discharge interface", "As per vehicle configuration"],
   ["Operating temp. (charge)", "0 °C to 45 °C"],
   ["Operating temp. (discharge)", "−10 °C to 55 °C"],
@@ -73,8 +73,7 @@ let html = `<thead><tr><th scope="col">Model</th>${SCOOTER.map((m, i) => `<th sc
 rows.forEach(([label, val]) => {
   html += `<tr><th scope="row">${label}</th>`;
   if (typeof val === "function") html += SCOOTER.map((m, i) => `<td data-col="${i}">${val(m)}</td>`).join("");
-  else if (val === "dims") html += `<td data-col="0">203 × 152 × 305</td><td class="span" colspan="4">483 × 229 × 152 (19" × 9" × 6")</td>`;
-  else html += `<td class="span" colspan="5">${val}</td>`;
+  else html += `<td class="span" colspan="${SCOOTER.length}">${val}</td>`;
   html += "</tr>";
 });
 table.innerHTML = html + "</tbody>";
@@ -110,3 +109,9 @@ vin.addEventListener("input", calc); ahin.addEventListener("input", calc);
 calc();
 
 select(idx, { initial: true });
+
+// "See it in 3D" links on the photo tiles
+window.addEventListener("hashchange", () => {
+  const i = SCOOTER.findIndex((m) => location.hash === "#" + m.id);
+  if (i >= 0) { select(i); $("l2-viewer").scrollIntoView({ behavior: "smooth", block: "center" }); }
+});

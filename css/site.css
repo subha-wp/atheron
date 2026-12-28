@@ -384,7 +384,7 @@ table.specs { width: 100%; border-collapse: collapse; min-width: 820px; font-siz
 .photo-card { border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--line); background: #fff; }
 
 /* Rickshaw compare */
-.compare { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.compare { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
 .cmp { border-radius: var(--radius-lg); border: 1px solid var(--line); background: var(--bg-2); padding: 28px; display: flex; flex-direction: column; transition: transform 0.35s var(--ease), border-color 0.3s; cursor: pointer; }
 .cmp:hover { transform: translateY(-6px); border-color: rgba(184, 230, 42, 0.5); }
 .cmp.featured { border-color: var(--lime); background: radial-gradient(90% 60% at 100% 0%, rgba(184, 230, 42, 0.16), transparent 60%), var(--bg-2); }
@@ -529,3 +529,22 @@ table.specs { width: 100%; border-collapse: collapse; min-width: 820px; font-siz
 .legal-table td:first-child { color: #fff; font-weight: 600; }
 .legal-table tr:last-child td { border-bottom: 0; }
 .legal-toc { align-self: start; max-height: calc(100vh - 120px); overflow-y: auto; }
+
+/* Product photos (white-background images) */
+.photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.photo-tile { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--bg-2); padding: 16px 16px 24px; }
+.photo-tile h3 { font-size: 1.3rem; margin: 18px 6px 4px; }
+.photo-tile p { margin: 0 6px 12px; }
+.photo-tile .arrow-link { margin: 0 6px; }
+.photo-main { border-radius: var(--radius); overflow: hidden; background: #fff; }
+.photo-main img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; }
+.photo-thumbs { display: flex; gap: 8px; margin-top: 10px; }
+.photo-thumbs button { width: 60px; height: 60px; padding: 0; border: 2px solid transparent; border-radius: 12px; overflow: hidden; background: #fff; opacity: 0.65; transition: opacity 0.2s, border-color 0.2s; }
+.photo-thumbs button:hover, .photo-thumbs button[aria-pressed="true"] { opacity: 1; }
+.photo-thumbs button[aria-pressed="true"] { border-color: var(--lime); }
+.photo-thumbs img { width: 100%; height: 100%; object-fit: cover; }
+.fam-card .fam-photo { width: auto; aspect-ratio: 1; background: #fff; border-radius: var(--radius); }
+.photo-card img { width: 100%; height: auto; }
+.viewer-fallback { background: #fff; border-radius: var(--radius); }
+@media (max-width: 1024px) { .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 680px) { .photo-grid { grid-template-columns: minmax(0, 1fr); } }

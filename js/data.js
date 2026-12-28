@@ -18,30 +18,38 @@ export const LEGAL = {
   gstin: "19ABGCA0296G1ZL",
 };
 
-// AT L2 Series — electric scooters. Dimensions in mm: [width, height, depth].
+// AT L2 Series — electric scooters. dims drive the 3D model [width, height, depth]; dimText is what the site shows.
+// 60V 45Ah: the 3D follows the product photo (tall box), while the brochure size is 483 × 229 × 152 mm.
 export const SCOOTER = [
   { id: "l2-60-30", name: "AT L2 60V 30Ah", v: 60, ah: 30, kwh: 1.8, range: [60, 70], dims: [203, 305, 152], dimText: "203 × 152 × 305", shape: "tall", warranty: 36 },
-  { id: "l2-60-45", name: "AT L2 60V 45Ah", v: 60, ah: 45, kwh: 2.7, range: [90, 105], dims: [483, 229, 152], dimText: "483 × 229 × 152 (19\" × 9\" × 6\")", shape: "flat", warranty: 36 },
+  { id: "l2-60-45", name: "AT L2 60V 45Ah", v: 60, ah: 45, kwh: 2.7, range: [90, 105], dims: [203, 305, 152], dimText: "483 × 229 × 152 (19\" × 9\" × 6\")", shape: "tall", warranty: 36 },
   { id: "l2-60-52", name: "AT L2 60V 52Ah", v: 60, ah: 52, kwh: 3.12, range: [105, 120], dims: [483, 229, 152], dimText: "483 × 229 × 152 (19\" × 9\" × 6\")", shape: "flat", warranty: 36 },
   { id: "l2-60-60", name: "AT L2 60V 60Ah", v: 60, ah: 60, kwh: 3.6, range: [120, 140], dims: [483, 229, 152], dimText: "483 × 229 × 152 (19\" × 9\" × 6\")", shape: "flat", warranty: 36 },
+  // 72V 30Ah: range worked out from the brochure benchmark (25.7–30 Wh per km); 3D size is illustrative.
+  { id: "l2-72-30", name: "AT L2 72V 30Ah", v: 72, ah: 30, kwh: 2.16, range: [72, 84], dims: [203, 305, 152], dimText: "Ask us", shape: "tall", warranty: 36 },
   { id: "l2-72-45", name: "AT L2 72V 45Ah", v: 72, ah: 45, kwh: 3.24, range: [105, 125], dims: [483, 229, 152], dimText: "483 × 229 × 152 (19\" × 9\" × 6\")", shape: "flat", warranty: 36 },
 ];
 
-// E-rickshaw power packs. Exact enclosure dimensions are not published, so the 3D shape is illustrative.
+// E-rickshaw power packs. Exact enclosure dimensions are not published, so the 3D proportions are measured from the product photos.
 export const RICKSHAW = [
   {
     id: "r-60-105", name: "60V 105Ah", tag: "Standard", v: 60, ah: 105, kwh: 6.3, warranty: 36, pro: false,
-    dims: [520, 250, 340], shape: "rickshaw",
+    dims: [520, 195, 369], shape: "rickshaw",
     features: ["Built for performance", "Engineered for reliability", "Safe. Stable. Long lasting."],
   },
   {
     id: "r-51-105-pro", name: "51.2V 105Ah PRO", tag: "PRO", v: 51.2, ah: 105, kwh: 5.376, warranty: 60, pro: true, ip: "IP66",
-    dims: [520, 250, 340], shape: "rickshaw",
+    dims: [520, 195, 369], shape: "rickshaw",
     features: ["Built for performance", "High cycle life", "Engineered for reliability", "IP66 protection"],
   },
   {
+    id: "r-64-105", name: "64V 105Ah", tag: "Standard", v: 64, ah: 105, kwh: 6.72, warranty: 36, pro: false,
+    dims: [520, 195, 369], shape: "rickshaw",
+    features: ["Built for performance", "Engineered for reliability", "Safe. Stable. Long lasting."],
+  },
+  {
     id: "r-60-100", name: "60V 100Ah", tag: "New", v: 60, ah: 100, kwh: 6.0, warranty: null, pro: false,
-    dims: [520, 245, 330], shape: "rickshaw",
+    dims: [520, 195, 369], shape: "rickshaw",
     features: ["LiFePO₄ chemistry", "Smart BMS", "Bluetooth-ready for Atheron EV OS"],
   },
 ];

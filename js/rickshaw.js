@@ -61,4 +61,10 @@ $("t-rotate").addEventListener("click", (e) => {
 });
 
 select(idx, { initial: true });
+
+// "See it in 3D" links on the photo tiles
+window.addEventListener("hashchange", () => {
+  const i = RICKSHAW.findIndex((m) => location.hash === "#" + m.id);
+  if (i >= 0) { select(i); $("r-viewer").scrollIntoView({ behavior: "smooth", block: "center" }); }
+});
 mountPhone(document.querySelector("[data-phone]"));

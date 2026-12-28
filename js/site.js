@@ -128,7 +128,20 @@ export function rangeFill(input) {
   set();
 }
 
+// Product photo galleries: thumbnails swap the main photo
+function galleries() {
+  document.querySelectorAll("[data-gallery]").forEach((g) => {
+    const main = g.querySelector(".photo-main img");
+    g.querySelectorAll("[data-full]").forEach((b) => b.addEventListener("click", () => {
+      main.src = b.dataset.full;
+      main.alt = b.querySelector("img").alt;
+      g.querySelectorAll("[data-full]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    }));
+  });
+}
+
 renderChrome();
+galleries();
 reveals();
 counters();
 tilt();
